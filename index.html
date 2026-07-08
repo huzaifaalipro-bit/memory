@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huzaifa Ali | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="particles-js"></div>
+
+    <nav class="navbar">
+        <div class="logo">HA</div>
+        
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        
+        <div class="nav-actions">
+            <button id="themeToggle" class="theme-btn">☀️ Light Mode</button>
+            
+            <div class="menu-toggle" id="mobileMenu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="about" class="hero-section">
+        <h1 class="reveal">Adab, I'm <span class="highlight">Huzaifa Ali</span></h1>
+        <p class="reveal">Web Developer Intern | Building clean, interactive digital experiences.</p>
+        
+        <div class="hero-buttons reveal">
+            <a href="resume.pdf" download="Huzaifa_Ali_Resume.pdf" class="btn download-btn">📄 Download Resume</a>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <h2 class="reveal">What I Do</h2>
+        <div class="skills-grid">
+            <div class="skill-card reveal">Backend And Frontend Development</div>
+            <div class="skill-card reveal">Code Machines in Verilog using Vivado</div>
+            <div class="skill-card reveal">Build complex Data Structure projects using C++ and Python</div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <h2 class="reveal">Projects Gallery</h2>
+        <div class="projects-grid">
+            <div class="project-card reveal">
+                <div class="project-content">
+                    <h3>Astronomical KD-Tree Analyzer</h3>
+                    <p>Developed a high-performance KD-Tree project using C++ and Python to analyze coordinates and movements of moons and planetary bodies.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">C++</span> 
+                        <span class="tech-tag">Python</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card reveal">
+                <div class="project-content">
+                    <h3>Hardware Simulation Modules</h3>
+                    <p>Designed and simulated custom digital components, button debouncers, and VGA modules in Verilog targeted for FPGA boards.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Verilog</span> 
+                        <span class="tech-tag">Vivado</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2 class="reveal">Get In Touch</h2>
+        
+        <form id="contactForm" class="contact-form reveal" novalidate>
+            <div class="form-group">
+                <input type="text" id="userName" placeholder="Your Name" required>
+                <span class="error-msg" id="nameError">Name is required</span>
+            </div>
+            <div class="form-group">
+                <input type="email" id="userEmail" placeholder="Your Email" required>
+                <span class="error-msg" id="emailError">Please enter a valid email address</span>
+            </div>
+            <div class="form-group">
+                <textarea id="userMessage" placeholder="Your Message" rows="4" required></textarea>
+                <span class="error-msg" id="messageError">Message cannot be empty</span>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <div id="contactDetails" class="contact-info hidden">
+            <h3>Thank you! Here are my direct details:</h3>
+            <p><strong>Email:</strong> huzaifa.ali@example.com</p>
+            <p><strong>Phone:</strong> +92 300 1234567</p>
+            <p><strong>LinkedIn:</strong> <a href="https://linkedin.com" target="_blank" class="highlight">linkedin.com/in/huzaifa-ali</a></p>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.10.1/tsparticles.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
